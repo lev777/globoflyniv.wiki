@@ -7,7 +7,6 @@ Welcome to the globoflyniv wiki!
 * https://upvhq.blogspot.com
 * https://burningtheground.net
 * http://mccannonlabs.blogspot.com
-* 
 
 ### Semi-Public
 
